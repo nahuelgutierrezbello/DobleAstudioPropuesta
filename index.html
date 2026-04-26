@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doble A Studio | Contenido Visual</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Work+Sans:wght@300;600;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --black: #000000;
+        --white: #ffffff;
+        --gray: #0a0a0a;
+        --font-heading: "Syncopate", sans-serif;
+        --font-body: "Work Sans", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        cursor: none;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: var(--black);
+        color: var(--white);
+        overflow-x: hidden;
+      }
+
+      /* Cursor Custom */
+      #custom-cursor {
+        width: 20px;
+        height: 20px;
+        background-color: var(--white);
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        z-index: 9999;
+        mix-blend-mode: difference;
+        transition: transform 0.1s ease;
+      }
+
+      /* HEADER - LOGO TAMAÑO EQUILIBRADO */
+      header {
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .hero-logo {
+        width: 100%;
+        max-width: 275px; /* Reducido a la mitad para mayor elegancia */
+        height: auto;
+        filter: invert(1);
+        margin-bottom: 25px;
+        animation: fadeIn 1.2s ease-out;
+      }
+
+      .hero-title {
+        font-family: var(--font-heading);
+        font-size: clamp(1.2rem, 4vw, 2.5rem);
+        line-height: 1.2;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.8;
+      }
+
+      /* SECCIÓN PLANES */
+      .plans-section {
+        padding: 80px 20px;
+        background-color: var(--white);
+        color: var(--black);
+      }
+
+      .section-title {
+        font-family: var(--font-heading);
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 50px;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+      }
+
+      .plans-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .plan-card {
+        border: 4px solid var(--black);
+        transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .plan-card:hover {
+        transform: translateY(-10px);
+      }
+      .plan-card img {
+        width: 100%;
+        display: block;
+      }
+
+      /* PORTFOLIO REELS */
+      .portfolio-section {
+        padding: 100px 15px;
+        background-color: var(--black);
+      }
+
+      .reels-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 20px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .reel-item {
+        background: #000;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #1a1a1a;
+        transition: all 0.3s ease;
+      }
+
+      .reel-item:hover {
+        border-color: #555;
+        transform: scale(1.02);
+      }
+
+      .reel-item iframe {
+        width: 100%;
+        min-height: 560px;
+        border: none;
+      }
+
+      .reel-info {
+        padding: 12px;
+        font-size: 0.65rem;
+        font-family: var(--font-heading);
+        text-align: center;
+        color: #444;
+        letter-spacing: 1px;
+      }
+
+      /* FOOTER */
+      footer {
+        padding: 100px 20px;
+        text-align: center;
+        border-top: 1px solid #1a1a1a;
+      }
+
+      .cta-wa {
+        font-family: var(--font-heading);
+        background: var(--white);
+        color: var(--black);
+        padding: 20px 45px;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 1rem;
+        transition: all 0.3s;
+        border: 2px solid var(--white);
+      }
+
+      .cta-wa:hover {
+        background: transparent;
+        color: var(--white);
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero-logo {
+          max-width: 200px;
+        }
+        .plans-container {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="custom-cursor"></div>
+
+    <header>
+      <img src="4.png" alt="Doble A Studio" class="hero-logo" />
+    </header>
+
+    <section class="plans-section">
+      <h2 class="section-title">Nuestras Propuestas</h2>
+      <div class="plans-container">
+        <div class="plan-card">
+          <img src="1 (1).png" alt="Pack Regular" />
+        </div>
+        <div class="plan-card">
+          <img src="2 (1).png" alt="Pack Premium" />
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section">
+      <h2 class="section-title" style="color: white; margin-bottom: 60px">
+        Proyectos Destacados
+      </h2>
+      <div class="reels-grid">
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DWzOmANEUXI/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">VET. ESTUDIO GANADERO</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DXKhm3WERbF/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">VET. ESTUDIO GANADERO</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DWygYvZESYw/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">VET. ESTUDIO GANADERO</div>
+        </div>
+
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DXSZtkRkh3u/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">ESTANCIA LA ALAMEDA</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DNnsAk1NZsZ/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">ESTANCIA LA ALAMEDA</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DTL5xKpEURX/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">ESTANCIA LA ALAMEDA</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DIxD1q_MjAJ/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">ESTANCIA LA ALAMEDA</div>
+        </div>
+
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DUrLtniEiEO/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">LOS RANQUELES</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DV7OOFwjmbb/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">LOS RANQUELES</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DWrv5CykuTo/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">LOS RANQUELES</div>
+        </div>
+
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DPuaE6KEfWd/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">CERVECERIA KIBOR</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DRIyRrcCE9u/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">CERVECERIA KIBOR</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DUwK0kjFchg/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">CERVECERIA KIBOR</div>
+        </div>
+
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/DWe2H-aEwPk/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">LA FONDA PIZZA</div>
+        </div>
+        <div class="reel-item">
+          <iframe
+            src="https://www.instagram.com/reel/C2NCEkjuDTL/embed"
+            scrolling="no"
+          ></iframe>
+          <div class="reel-info">CABAÑA CANELA</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <h2 class="section-title" style="color: white">¿Hablamos?</h2>
+      <a href="https://wa.me/TU_NUMERO" class="cta-wa">WHATSAPP DIRECTO</a>
+      <p
+        style="
+          margin-top: 60px;
+          opacity: 0.2;
+          font-size: 0.6rem;
+          font-family: var(--font-heading);
+        "
+      >
+        @DOBLEASTUDIO.ES | CHASCOMÚS
+      </p>
+    </footer>
+
+    <script>
+      const cursor = document.getElementById("custom-cursor");
+      document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+      });
+
+      const interactives = document.querySelectorAll(
+        ".plan-card, .reel-item, .cta-wa",
+      );
+      interactives.forEach((el) => {
+        el.addEventListener("mouseover", () => {
+          cursor.style.transform = "scale(4)";
+        });
+        el.addEventListener("mouseout", () => {
+          cursor.style.transform = "scale(1)";
+        });
+      });
+    </script>
+  </body>
+</html>
